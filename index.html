@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia — UI Designer & Developer</title>
+    <meta name="description" content="Julia's portfolio — UI Designer & Developer based in London.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Manrope:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- ========== LINK TO MAIN STYLESHEET ========== -->    
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#home" class="logo">Julia.</a>
+
+            <nav class="navbar" id="navbar">
+                <div class="navbar-top">
+                    <a href="#home" class="logo">Julia.</a>
+                    <button class="nav-close-btn" id="navClose" aria-label="Close menu">
+                        <ion-icon name="close-outline"></ion-icon>
+                    </button>
+                </div>
+                <ul class="navbar-list">
+                    <li><a href="#home" class="navbar-link" data-nav>Home</a></li>
+                    <li><a href="#about" class="navbar-link" data-nav>About</a></li>
+                    <li><a href="#projects" class="navbar-link" data-nav>Projects</a></li>
+                    <li><a href="#contact" class="navbar-link" data-nav>Contact</a></li>
+                </ul>
+                <div class="nav-contact">
+                    <a href="mailto:info@email.com">info@email.com</a>
+                    <a href="tel:001234567890">00 (123) 456 78 90</a>
+                </div>
+                <ul class="social-list">
+                    <li><a href="#" class="social-link"><ion-icon name="logo-dribbble"></ion-icon></a></li>
+                    <li><a href="#" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+                    <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"></button>
+                <button class="nav-open-btn" id="navOpen" aria-label="Open menu">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+
+        <!-- ========== HERO ========== -->
+        <section class="section hero" id="home">
+            <div class="container">
+
+                <div class="hero-img-wrap" data-reveal="left">
+                    <img src="assets/images/hero-banner.jpg" alt="Julia" loading="eager">
+                </div>
+
+                <div class="hero-content" data-reveal="right">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        Available for freelance
+                    </div>
+
+                    <h1 class="h1">Hello, I'm Julia</h1>
+
+                    <!-- Fixed-height typed line — NEVER shifts layout -->
+                    <div class="typed-line">
+                        <span id="typed"></span><span class="typed-cursor"></span>
+                    </div>
+
+                    <p class="section-text">
+                        A freelance UI designer &amp; developer based in London.
+                        I craft clean, purposeful digital experiences that people actually enjoy using.
+                    </p>
+
+                    <div class="btn-wrap">
+                        <a href="#projects" class="btn btn-primary">See My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========== STATS ==========-->
+        <section class="stats" id="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="count" data-to="250">0</span><span class="acc">+</span></div>
+                        <div class="stat-lbl">Projects Delivered</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="count" data-to="98">0</span><span class="acc">%</span></div>
+                        <div class="stat-lbl">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="count" data-to="7">0</span><span class="acc">+</span></div>
+                        <div class="stat-lbl">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="count" data-to="40">0</span><span class="acc">+</span></div>
+                        <div class="stat-lbl">Happy Clients</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+            <div class="container">
+
+                <div class="about-wrap">
+                    <div data-reveal="left">
+                        <p class="eyebrow">About Me</p>
+                        <h2 class="h2 section-title">What I Do</h2>
+                        <p class="section-text" style="margin-block-end:28px">
+                            I turn complex problems into simple, beautiful interfaces. With a background spanning design
+                            systems,
+                            mobile apps, and front-end development — I bridge the gap between how something looks and
+                            how it works.
+                        </p>
+                        <p class="skills-label">Tools &amp; Skills</p>
+                        <div class="tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">HTML &amp; CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Design Systems</span>
+                            <span class="tag">Prototyping</span>
+                            <span class="tag">SEO</span>
+                            <span class="tag">Accessibility</span>
+                            <span class="tag">Webflow</span>
+                        </div>
+                    </div>
+                    <div data-reveal="right">
+                        <img src="./assets/images/hero-banner.jpg" alt="Julia working" class="about-photo">
+                    </div>
+                </div>
+
+                <ul class="grid-list">
+                    <li data-reveal="bottom">
+                        <div class="service-card">
+                            <div class="svc-icon"><img src="./assets/images/icon-1.svg" alt="" aria-hidden="true"></div>
+                            <h3 class="h4">Web Design</h3>
+                            <p>Pixel-perfect, responsive designs that feel at home on any screen — from landing pages to
+                                complex
+                                dashboards.</p>
+                        </div>
+                    </li>
+                    <li data-reveal="bottom" data-reveal-delay="0.1s">
+                        <div class="service-card">
+                            <div class="svc-icon"><img src="./assets/images/icon-2.svg" alt="" aria-hidden="true"></div>
+                            <h3 class="h4">Mobile Design</h3>
+                            <p>App interfaces built around how people actually use their phones — thumb-friendly, fast,
+                                intuitive.</p>
+                        </div>
+                    </li>
+                    <li data-reveal="bottom" data-reveal-delay="0.2s">
+                        <div class="service-card">
+                            <div class="svc-icon"><img src="./assets/images/icon-3.svg" alt="" aria-hidden="true"></div>
+                            <h3 class="h4">Development</h3>
+                            <p>I don't just hand off mockups — I build them. Clean semantic HTML, modern CSS, and
+                                vanilla JS.</p>
+                        </div>
+                    </li>
+                    <li data-reveal="bottom" data-reveal-delay="0.3s">
+                        <div class="service-card">
+                            <div class="svc-icon"><img src="./assets/images/icon-4.svg" alt="" aria-hidden="true"></div>
+                            <h3 class="h4">SEO</h3>
+                            <p>Sites that search engines and users both love — semantic structure, fast load times,
+                                clean metadata.
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section project" id="projects">
+            <div class="container">
+
+                <div class="proj-header" data-reveal="top">
+                    <div class="proj-header-inner">
+                        <div>
+                            <p class="eyebrow">Portfolio</p>
+                            <h2 class="h2 section-title">Latest Projects</h2>
+                            <p class="section-text">Hand-picked work I'm proud to show off.</p>
+                        </div>
+                        <a href="#" class="btn btn-secondary" style="flex-shrink:0">All Projects</a>
+                    </div>
+                </div>
+
+                <ul class="grid-list">
+                    <li data-reveal="bottom">
+                        <div class="project-card">
+                            <div class="card-content">
+                                <p class="card-tag" style="color:#a07cc5">Web Design</p>
+                                <h3 class="h3 card-title">Snowlake Theme</h3>
+                                <p class="card-text">A minimal SaaS marketing theme built on clean grid principles —
+                                    shipped to 1,200+
+                                    customers.</p>
+                                <a href="#" class="card-link" style="color:#a07cc5">
+                                    See Project <ion-icon name="arrow-forward-outline"></ion-icon>
+                                </a>
+                            </div>
+                            <div class="card-banner">
+                                <img src="./assets/images/project-1.png" alt="Snowlake Theme" loading="lazy">
+                            </div>
+                        </div>
+                    </li>
+                    <li data-reveal="bottom" data-reveal-delay="0.1s">
+                        <div class="project-card">
+                            <div class="card-content">
+                                <p class="card-tag" style="color:#3f78e0">Mobile Design</p>
+                                <h3 class="h3 card-title">Budget App</h3>
+                                <p class="card-text">A personal finance app that makes tracking spending feel less like
+                                    a chore — 4.8★
+                                    on the App Store.</p>
+                                <a href="#" class="card-link" style="color:#3f78e0">
+                                    See Project <ion-icon name="arrow-forward-outline"></ion-icon>
+                                </a>
+                            </div>
+                            <div class="card-banner">
+                                <img src="./assets/images/project-2.png" alt="Budget App" loading="lazy">
+                            </div>
+                        </div>
+                    </li>
+                    <li data-reveal="bottom">
+                        <div class="project-card">
+                            <div class="card-content">
+                                <p class="card-tag" style="color:#7cb798">Web Design</p>
+                                <h3 class="h3 card-title">Missio Theme</h3>
+                                <p class="card-text">A nonprofit-focused WordPress theme emphasising trust, clarity, and
+                                    donation
+                                    conversion.</p>
+                                <a href="#" class="card-link" style="color:#7cb798">
+                                    See Project <ion-icon name="arrow-forward-outline"></ion-icon>
+                                </a>
+                            </div>
+                            <div class="card-banner">
+                                <img src="./assets/images/project-3.png" alt="Missio Theme" loading="lazy">
+                            </div>
+                        </div>
+                    </li>
+                    <li data-reveal="bottom" data-reveal-delay="0.1s">
+                        <div class="project-card">
+                            <div class="card-content">
+                                <p class="card-tag" style="color:#d16b86">Mobile Design</p>
+                                <h3 class="h3 card-title">Storage App</h3>
+                                <p class="card-text">A cloud storage redesign that cut user drop-off by 34% through
+                                    smarter information
+                                    architecture.</p>
+                                <a href="#" class="card-link" style="color:#d16b86">
+                                    See Project <ion-icon name="arrow-forward-outline"></ion-icon>
+                                </a>
+                            </div>
+                            <div class="card-banner">
+                                <img src="./assets/images/project-4.png" alt="Storage App" loading="lazy">
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="contact-card">
+
+                    <div data-reveal="left">
+                        <div class="contact-icon">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+                        <p class="eyebrow">Get In Touch</p>
+                        <h2 class="h2 section-title">Like what you see?<br>Let's build something.</h2>
+                        <p class="section-text">
+                            Whether it's a quick question or a full project brief — my inbox is always open.
+                            I'll get back to you within 24 hours.
+                        </p>
+                    </div>
+
+                    <div data-reveal="right">
+                        <form id="contactForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="fName" placeholder="Your name *" class="input"
+                                        autocomplete="name">
+                                    <p class="err-msg" id="errName">Please enter your name.</p>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="fEmail" placeholder="Email address *" class="input"
+                                        autocomplete="email">
+                                    <p class="err-msg" id="errEmail">Please enter a valid email.</p>
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-block-end:20px">
+                                <textarea id="fMsg" placeholder="Tell me about your project *" class="input"></textarea>
+                                <p class="err-msg" id="errMsg">Please write a message.</p>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="submitBtn">
+                                <ion-icon name="send-outline"></ion-icon> Send Message
+                            </button>
+                        </form>
+                        <div class="form-success" id="formOk">
+                            <ion-icon name="checkmark-circle-outline"></ion-icon>
+                            <p><strong>Message sent!</strong><br>I'll be in touch within 24 hours.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2024 Julia. Designed &amp; built with care.</p>
+                <ul class="social-list">
+                    <li><a href="#" class="social-link" aria-label="Twitter"><ion-icon
+                                name="logo-twitter"></ion-icon></a></li>
+                    <li><a href="#" class="social-link" aria-label="Dribbble"><ion-icon
+                                name="logo-dribbble"></ion-icon></a></li>
+                    <li><a href="#" class="social-link" aria-label="Instagram"><ion-icon
+                                name="logo-instagram"></ion-icon></a>
+                    </li>
+                    <li><a href="#" class="social-link" aria-label="LinkedIn"><ion-icon
+                                name="logo-linkedin"></ion-icon></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+    <!-- ========== LINK TO MAIN JAASCRIPT-DESU ========== -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
