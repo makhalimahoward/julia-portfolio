@@ -2,7 +2,9 @@
 
 A clean, modern portfolio template originally designed for a freelance UI designer persona. Built with plain HTML, CSS, and JavaScript — no frameworks, no build tools, no dependencies. Clone it and go.
 
-🔗 **Live Demo:** [https://juliaa-portfolio.pages.dev/]
+[![Julia](.github/preview.webp)](https://juliaa-portfolio.pages.dev)
+
+**[See it live](https://juliaa-portfolio.pages.dev)**
 
 ## Features
 
@@ -43,3 +45,7 @@ Free to use for personal or commercial portfolios. Fork it, strip it down, rebui
 ## License
 
 MIT — do whatever you want with it.
+
+---
+
+Built by [Howard Makhalima](https://howardmakhalima.com)
